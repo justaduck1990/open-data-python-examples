@@ -6,6 +6,8 @@ Each folder has the full write-up (`README.md`) and the code from it (`example*.
 
 If you would rather not run and maintain these yourself, each folder links to a hosted version on [Apify](https://apify.com/justaduck) that I built: same data, on a schedule, exported as CSV, JSON or Excel.
 
+Comparing tools? Side-by-side comparisons of the official APIs and the ready-made Actors for each of these sources (price per 1,000 results, fields, coverage, and when to pick a competitor or the free API instead) are at [apify.justaduck.app](https://apify.justaduck.app/).
+
 ## Jobs (Greenhouse, Lever, Ashby, remote boards)
 
 | Example | Hosted version |
